@@ -1,0 +1,3 @@
+2026-05-18 20:11:23,662 - INFO - [ConcurrentFuturesInstrumentor] Successfully instrumented concurrent.futures.ThreadPoolExecutor
+2026-05-18 20:16:03,405 - WARNING - end_session() is deprecated and will be removed in v4 in the future. Use agentops.end_trace() instead.
+2026-05-18 20:16:03,408 - WARNING - end_session called but no active trace context found.
